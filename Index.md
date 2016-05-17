@@ -16,3 +16,6 @@ The index is the page you first open up to. This page allows you to log in, regi
 
 ## Forgot Something
 > This is where you can recover your password. Upon clicking _Forgot Something_, fill the _Email Address_ field with the email address used during the registration process, and upon clicking _Reset Password_, a link will be sent to your email address which will allow you to reset it. If for any reason the email does not appear in your inbox, please check your spam mail.
+
+## Report an Issue
+> If you encounter any issues or bugs that you feel should be addressed, please report them by clicking _Report an Issue_. 
