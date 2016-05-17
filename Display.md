@@ -1,0 +1,1 @@
+The display page is the page that displays the Student Services information. This can be reached at [rmhstechteam.github.io/display](rmhstechteam.github.io/display).
