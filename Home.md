@@ -49,3 +49,15 @@ The dashboard is where you can edit your location, availability, and note. It is
 
 ### Wiki / Report an Issue
 > The wiki outlines how to use the web application. If you encounter any issues or bugs that you feel should be addressed, [here](https://github.com/rmhstechteam/rmhstechteam.github.io/issues) is where they should be reported.
+
+# Revisions
+### 17 May 2016
+> * Fixed a variety of bugs
+* All libraries are now locally hosted as opposed to being imported (increases performance)
+* Removed all _Username_ fields, which is now _Email Address_ instead
+* A Wiki and its appropriate link is now included
+* Code readability has been greatly increased
+* Display page has been restyled
+* Removed redundant code
+* Fixed view port not being displayed properly
+* More...
