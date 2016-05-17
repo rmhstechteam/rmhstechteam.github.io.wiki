@@ -3,6 +3,7 @@ Welcome to the Student Services wiki. The following content will briefly outline
 # **Resources**
 * [Index](https://github.com/rmhstechteam/rmhstechteam.github.io/wiki/Index)
 * [Dashboard](https://github.com/rmhstechteam/rmhstechteam.github.io/wiki/Dashboard)
+* [Display](https://github.com/rmhstechteam/rmhstechteam.github.io/wiki/Display)
 
 # **Index**
 The index is the page you first open up to. This page allows you to log in, register, recover a lost password, or report an issue. Fields, such as _Email Address_, will be italicized for clarity. 
