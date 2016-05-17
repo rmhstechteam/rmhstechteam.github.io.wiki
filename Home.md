@@ -1,4 +1,4 @@
-Welcome to the Student Services wiki. The following content will briefly outline how to use the web application.
+Welcome to the Student Services wiki. The following content will briefly outline how to use the web application. If you encounter any issues or bugs that need attention, please report them [here](https://github.com/rmhstechteam/rmhstechteam.github.io/issues).
 
 # **Resources**
 * [Index](https://github.com/rmhstechteam/rmhstechteam.github.io/wiki/Index)
@@ -24,8 +24,8 @@ The index is the page you first open up to. This page allows you to log in, regi
 ### Forgot Something
 > This is where you can recover your password. Upon clicking _Forgot Something_, fill the _Email Address_ field with the email address used during the registration process, and upon clicking _Reset Password_, a link will be sent to your email address which will allow you to reset it. If for any reason the email does not appear in your inbox, please check your spam mail.
 
-### Report an Issue
-> If you encounter any issues or bugs that you feel should be addressed, please report them by clicking _Report an Issue_.
+### Wiki
+> The wiki outlines how to use the web application. If you encounter any issues or bugs that you feel should be addressed, [here](https://github.com/rmhstechteam/rmhstechteam.github.io/issues) is where they should be reported.
 
 # **Dashboard**
 The dashboard is where you can edit your location, availability, and note. It is important to note that options here do not actually update unless you manually tap the _Update_ button. You can see when you last updated your information by looking at the _Last Updated_ label, which is located near the bottom of the form.
@@ -45,5 +45,5 @@ The dashboard is where you can edit your location, availability, and note. It is
 ### Log Out
 > Logging out will do just that, log you out and bring you back to the index.
 
-### Report an Issue
-> If you encounter any issues or bugs that you feel should be addressed, please report them by clicking _Report an Issue_. 
+### Wiki
+> The wiki outlines how to use the web application. If you encounter any issues or bugs that you feel should be addressed, [here](https://github.com/rmhstechteam/rmhstechteam.github.io/issues) is where they should be reported.
