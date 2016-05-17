@@ -24,7 +24,7 @@ The index is the page you first open up to. This page allows you to log in, regi
 ### Forgot Something
 > This is where you can recover your password. Upon clicking _Forgot Something_, fill the _Email Address_ field with the email address used during the registration process, and upon clicking _Reset Password_, a link will be sent to your email address which will allow you to reset it. If for any reason the email does not appear in your inbox, please check your spam mail.
 
-### Wiki
+### Wiki / Report an Issue
 > The wiki outlines how to use the web application. If you encounter any issues or bugs that you feel should be addressed, [here](https://github.com/rmhstechteam/rmhstechteam.github.io/issues) is where they should be reported.
 
 # **Dashboard**
@@ -45,5 +45,5 @@ The dashboard is where you can edit your location, availability, and note. It is
 ### Log Out
 > Logging out will do just that, log you out and bring you back to the index.
 
-### Wiki
+### Wiki / Report an Issue
 > The wiki outlines how to use the web application. If you encounter any issues or bugs that you feel should be addressed, [here](https://github.com/rmhstechteam/rmhstechteam.github.io/issues) is where they should be reported.
