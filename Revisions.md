@@ -6,4 +6,5 @@
 * Code readability has been greatly increased
 * Display page has been restyled
 * Removed redundant code
+* Fixed view port not being displayed properly
 * More...
