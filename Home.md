@@ -1,4 +1,4 @@
-Welcome to the Student Services wiki. The following content will briefly outline how to use the web application. If you encounter any issues or bugs that need attention, please report them [here](https://github.com/rmhstechteam/rmhstechteam.github.io/issues).
+Welcome to the Student Services wiki. The following content will briefly outline how to use the web application. If you encounter any issues or bugs that need attention, please report them [here](https://github.com/rmhstechteam/rmhstechteam.github.io/issues). Alternatively, you can click on the "Issues" link at the top of this page.
 
 # **Resources**
 * [Index](https://github.com/rmhstechteam/rmhstechteam.github.io/wiki/Index)
